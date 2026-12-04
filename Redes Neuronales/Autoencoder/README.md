@@ -1,4 +1,4 @@
-#Autoencoder Convolucional Profundo
+# Autoencoder Convolucional Profundo
 
 Este proyecto corresponde al trabajo final de la materia Redes Neuronales de la Licenciatura en Matemática Aplicada (FaMAF -- UNC).
 
